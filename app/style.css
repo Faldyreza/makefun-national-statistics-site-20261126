@@ -168,4 +168,6 @@ footer.site hr { border: 0; border-top: 1px solid var(--line); margin: 0 0 14px;
 }
 @media (max-width: 460px) {
   .kpis { grid-template-columns: 1fr; }
+  .kpi .k-value { font-size: 26px; }
+  .kpi .k-label { overflow-wrap: break-word; }
 }

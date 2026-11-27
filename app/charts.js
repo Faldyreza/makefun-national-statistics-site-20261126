@@ -12,7 +12,7 @@ function svgOpen(w, h, label) {
 
 // Grafik batang vertikal, mendukung nilai negatif (batang turun ke bawah nol).
 function barChart(el, opts) {
-  var W = 640, H = 300, padL = 46, padR = 12, padT = 26, padB = 34;
+  var W = 640, H = 252, padL = 46, padR = 12, padT = 26, padB = 34;
   var vals = opts.series.map(function (p) { return p.value; });
   var max = Math.max.apply(null, vals.concat([0]));
   var min = Math.min.apply(null, vals.concat([0]));
@@ -35,7 +35,12 @@ function barChart(el, opts) {
     var y = p.value >= 0 ? zeroY - h : zeroY;
     var color = p.value < 0 ? '#b3402a' : (opts.color || '#0f766e');
     out.push('<rect x="' + (cx - bw / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw + '" height="' + Math.max(h, 2).toFixed(1) + '" rx="3" fill="' + color + '"/>');
-    out.push('<text x="' + cx.toFixed(1) + '" y="' + (p.value >= 0 ? y - 6 : y + h + 14).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2b2b">' + fmtNum(p.value, opts.decimals == null ? 2 : opts.decimals) + (opts.suffix || '') + '</text>');
+    if (p.value < 0) {
+      // Nilai negatif: label di dalam batang (putih) supaya tidak menabrak label tahun.
+      out.push('<text x="' + cx.toFixed(1) + '" y="' + (y + h - 7).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#fffdf8">' + fmtNum(p.value, opts.decimals == null ? 2 : opts.decimals) + (opts.suffix || '') + '</text>');
+    } else {
+      out.push('<text x="' + cx.toFixed(1) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2b2b">' + fmtNum(p.value, opts.decimals == null ? 2 : opts.decimals) + (opts.suffix || '') + '</text>');
+    }
     out.push('<text x="' + cx.toFixed(1) + '" y="' + (H - 12) + '" text-anchor="middle" font-size="12" fill="#5a6b6b">' + p.year + '</text>');
   });
   out.push('</svg>');
@@ -44,7 +49,7 @@ function barChart(el, opts) {
 
 // Grafik garis dengan titik dan label nilai.
 function lineChart(el, opts) {
-  var W = 640, H = 300, padL = 46, padR = 16, padT = 30, padB = 34;
+  var W = 640, H = 252, padL = 46, padR = 16, padT = 30, padB = 34;
   var vals = opts.series.map(function (p) { return p.value; });
   var max = Math.max.apply(null, vals), min = Math.min.apply(null, vals);
   var pad = (max - min) * 0.15 || 1;
@@ -70,7 +75,7 @@ function lineChart(el, opts) {
 
 // Grafik batang berkelompok (dua seri, mis. ekspor vs impor).
 function groupedBars(el, opts) {
-  var W = 640, H = 320, padL = 52, padR = 12, padT = 30, padB = 52;
+  var W = 640, H = 268, padL = 52, padR = 12, padT = 30, padB = 52;
   var all = [];
   opts.series.forEach(function (p) { all.push(p.a, p.b); });
   var max = Math.max.apply(null, all) * 1.08;
