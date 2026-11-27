@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STATISTIKA — Indonesia dalam Angka</title>
+<meta name="description" content="Situs statistik nasional Indonesia: penduduk, ekonomi, daerah, harga dan tenaga kerja. Semua angka riil dengan sumber dan tahun.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body data-page="index">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-name">STATISTIKA</span>
+      <span class="brand-tag">Indonesia</span>
+    </div>
+    <p class="brand-sub">Satu negara, dalam angka — resmi, terbaru, dan bisa dicek sumbernya.</p>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html" aria-current="page">Beranda</a>
+      <a href="ekonomi.html">Ekonomi</a>
+      <a href="penduduk.html">Penduduk</a>
+      <a href="daerah.html">Daerah</a>
+      <a href="harga.html">Harga &amp; Kerja</a>
+      <a href="sumber.html">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Dashboard · diperbarui 27 November 2026</p>
+  <h1>Indonesia dalam angka</h1>
+  <p class="lede">Enam angka utama negara — penduduk, ekonomi, harga, dan pekerjaan — masing-masing dengan sumber dan tahunnya. Klik menu di atas untuk grafik, tabel daerah, dan daftar sumber lengkap.</p>
+
+  <div class="kpis" id="kpis"><!-- diisi main.js dari data.js --></div>
+
+  <div class="cols">
+    <section class="card">
+      <h2>Penduduk terus tumbuh</h2>
+      <p>Dari 270,2 juta jiwa pada Sensus 2020 menjadi 284,4 juta jiwa pada proyeksi tengah tahun 2025.</p>
+      <div class="chart" id="chart-population"></div>
+      <p class="src"><strong>Sumber:</strong> BPS, proyeksi penduduk tengah tahun. 2020 = hasil Sensus Penduduk. Angka dibulatkan ke 0,1 juta jiwa.</p>
+    </section>
+
+    <section class="card">
+      <h2>Di mana orang Indonesia tinggal</h2>
+      <p>Lebih dari separuh penduduk tinggal di Jawa; Sumatera kedua dengan hampir seperlimanya.</p>
+      <div class="chart" id="chart-islands"></div>
+      <p class="src"><strong>Sumber:</strong> Kemendagri (Ditjen Dukcapil), Data Kependudukan Bersih Semester II 2025.</p>
+      <div class="callout">
+        <p><strong>288,3 juta jiwa</strong> tercatat administrasi per 31 Desember 2025 (Kemendagri) — angka ini menghitung penduduk terdaftar, sementara BPS memakai proyeksi tengah tahun 284,4 juta jiwa. Keduanya ditulis apa adanya, dengan metodenya.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="card tinted">
+    <h2>Sekilas: lima hal yang perlu diketahui</h2>
+    <ul class="tight">
+      <li><strong>Negara ke-4 terpadat di dunia</strong> — 285,7 juta jiwa (2025, World Bank WDI), di bawah India, Tiongkok, dan Amerika Serikat.</li>
+      <li><strong>Ekonomi terbesar ke-17 dunia</strong> — PDB US$ 1,45 triliun (2025, World Bank WDI), tumbuh 5,11% pada 2025 (BPS).</li>
+      <li><strong>69,0% penduduk usia kerja</strong> (15–64 tahun) pada 2025 — jendela bonus demografi (BPS).</li>
+      <li><strong>Surplus dagang 68 bulan berturut-turut</strong> sejak Mei 2020; surplus 2025 sebesar US$ 41,05 miliar (BPS).</li>
+      <li><strong>Kemiskinan terendah dalam sejarah pencatatan</strong> — 8,07% atau 22,93 juta jiwa pada Maret 2026 (BPS).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Jelajahi datanya</h2>
+    <ul class="tight">
+      <li><a href="ekonomi.html"><strong>Ekonomi</strong></a> — pertumbuhan PDB 2019–2025, PDB nominal, ekspor-impor, dan lima sektor terbesar.</li>
+      <li><a href="penduduk.html"><strong>Penduduk</strong></a> — struktur umur, harapan hidup, dan pangsa perkotaan.</li>
+      <li><a href="daerah.html"><strong>Daerah</strong></a> — tabel 12 provinsi terbesar yang bisa diurutkan dan dicari.</li>
+      <li><a href="harga.html"><strong>Harga &amp; Kerja</strong></a> — inflasi, pengangguran, kemiskinan, dan upah minimum 2026.</li>
+      <li><a href="sumber.html"><strong>Sumber</strong></a> — setiap angka, penerbitnya, dan catatan metodenya.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site">
+  <hr>
+  <p>STATISTIKA — situs statistik nasional statis. Semua angka berasal dari publikasi resmi (BPS, World Bank, Kemendagri, Kemnaker) dengan sumber dan tahun di setiap angka. Situs ini berjalan tanpa jaringan: seluruh data tersimpan di berkasnya sendiri.</p>
+</footer>
+</body>
+</html>

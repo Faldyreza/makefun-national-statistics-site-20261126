@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penduduk — STATISTIKA Indonesia</title>
+<meta name="description" content="Struktur umur, harapan hidup, urbanisasi dan pertumbuhan penduduk Indonesia.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body data-page="penduduk">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-name">STATISTIKA</span>
+      <span class="brand-tag">Indonesia</span>
+    </div>
+    <p class="brand-sub">Satu negara, dalam angka — resmi, terbaru, dan bisa dicek sumbernya.</p>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="ekonomi.html">Ekonomi</a>
+      <a href="penduduk.html" aria-current="page">Penduduk</a>
+      <a href="daerah.html">Daerah</a>
+      <a href="harga.html">Harga &amp; Kerja</a>
+      <a href="sumber.html">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Penduduk</p>
+  <h1>Penduduk: muda dan makin kota</h1>
+  <p class="lede">284,4 juta jiwa pada 2025 (BPS). Hampir tujuh dari sepuluh orang berada pada usia kerja, dan hampir enam dari sepuluh tinggal di perkotaan.</p>
+
+  <div class="kpis">
+    <div class="kpi accent"><div class="k-label">Penduduk</div><div class="k-value">284,4 jt</div><div class="k-note">Proyeksi tengah tahun 2025</div><div class="k-src">Sumber: BPS</div></div>
+    <div class="kpi"><div class="k-label">Harapan hidup</div><div class="k-value">71,3 th</div><div class="k-note">2024 · perempuan 73,4 · laki-laki 69,2</div><div class="k-src">Sumber: World Bank WDI</div></div>
+    <div class="kpi"><div class="k-label">Penduduk perkotaan</div><div class="k-value">59,4%</div><div class="k-note">2025 · ~169 juta jiwa</div><div class="k-src">Sumber: World Bank WDI</div></div>
+  </div>
+
+  <section class="card">
+    <h2>Struktur umur 2025</h2>
+    <p>Bonus demografi: penduduk usia kerja (15–64 tahun) mencapai 69,0% dari total penduduk.</p>
+    <div class="chart" id="chart-age"></div>
+    <p class="src"><strong>Sumber:</strong> BPS, proyeksi umur-jenis kelamin 2025. Anak-anak 66,7 juta jiwa; usia kerja 196,1 juta jiwa; lansia 21,6 juta jiwa.</p>
+  </section>
+
+  <div class="cols">
+    <section class="card">
+      <h2>Perkotaan vs perdesaan</h2>
+      <div class="stat-row">
+        <div class="donut-box"><div class="chart" id="chart-urban"></div></div>
+        <div>
+          <p><strong>59,4%</strong> penduduk tinggal di perkotaan pada 2025 (World Bank WDI) — naik dari 58,6% pada 2023.</p>
+          <p>Urbanisasi berjalan pelan tapi pasti: kota-kota besar di Jawa menampung arus migrasi dari desa dan dari luar Jawa.</p>
+        </div>
+      </div>
+      <p class="src"><strong>Sumber:</strong> World Bank WDI, 2025.</p>
+    </section>
+
+    <section class="card">
+      <h2>Pertumbuhan melambat</h2>
+      <p>Pertumbuhan penduduk <strong>0,78%</strong> pada 2025 (World Bank WDI), dengan angka fertilitas <strong>2,12</strong> anak per perempuan (2024) — mendekati tingkat pengganti 2,1.</p>
+      <p>Harapan hidup naik dari 68,4 tahun (2010) menjadi 71,3 tahun (2024), setelah sempat turun ke 67,5 tahun pada 2021 di masa pandemi.</p>
+      <p class="src"><strong>Sumber:</strong> World Bank WDI, 2010–2024.</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Tren jumlah penduduk</h2>
+    <div class="table-scroll">
+      <table class="data" id="tbl-population">
+        <thead><tr><th data-sort data-type="num">Tahun</th><th data-sort data-type="num" class="num">Penduduk (juta jiwa)</th><th data-sort>Ukuran</th><th data-sort>Sumber</th></tr></thead>
+        <tbody><!-- diisi main.js --></tbody>
+      </table>
+    </div>
+    <p class="src"><strong>Sumber:</strong> BPS. Klik judul kolom untuk mengurutkan.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <hr>
+  <p>STATISTIKA — situs statistik nasional statis. Semua angka berasal dari publikasi resmi (BPS, World Bank, Kemendagri, Kemnaker) dengan sumber dan tahun di setiap angka.</p>
+</footer>
+</body>
+</html>

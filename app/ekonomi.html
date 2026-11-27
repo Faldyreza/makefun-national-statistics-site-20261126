@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekonomi — STATISTIKA Indonesia</title>
+<meta name="description" content="Pertumbuhan PDB, PDB nominal, ekspor-impor dan sektor terbesar Indonesia 2019–2025.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body data-page="ekonomi">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-name">STATISTIKA</span>
+      <span class="brand-tag">Indonesia</span>
+    </div>
+    <p class="brand-sub">Satu negara, dalam angka — resmi, terbaru, dan bisa dicek sumbernya.</p>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="ekonomi.html" aria-current="page">Ekonomi</a>
+      <a href="penduduk.html">Penduduk</a>
+      <a href="daerah.html">Daerah</a>
+      <a href="harga.html">Harga &amp; Kerja</a>
+      <a href="sumber.html">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Ekonomi</p>
+  <h1>Ekonomi: tumbuh di atas 5% lagi</h1>
+  <p class="lede">PDB tumbuh 5,11% pada 2025 — lebih cepat dari 5,03% pada 2024 — dengan nilai Rp 23.821,1 triliun. Gunakan tombol di bawah grafik untuk beralih antara laju pertumbuhan dan nilai PDB.</p>
+
+  <div class="kpis">
+    <div class="kpi accent"><div class="k-label">Pertumbuhan PDB</div><div class="k-value">5,11%</div><div class="k-note">2025 (y-on-y)</div><div class="k-src">Sumber: BPS</div></div>
+    <div class="kpi"><div class="k-label">PDB harga berlaku</div><div class="k-value">Rp 23.821 tn</div><div class="k-note">2025</div><div class="k-src">Sumber: BPS</div></div>
+    <div class="kpi"><div class="k-label">PDB per kapita</div><div class="k-value">US$ 5.083</div><div class="k-note">2025 · Rp 83,7 juta</div><div class="k-src">Sumber: BPS</div></div>
+  </div>
+
+  <section class="card">
+    <h2>Pertumbuhan dan ukuran ekonomi</h2>
+    <div class="chart-toggle" role="group" aria-label="Pilih data grafik">
+      <button type="button" id="btn-growth" aria-pressed="true">Pertumbuhan PDB (%)</button>
+      <button type="button" id="btn-nominal" aria-pressed="false">PDB nominal (miliar US$)</button>
+    </div>
+    <div class="chart" id="chart-gdp"></div>
+    <p class="src" id="gdp-src"><strong>Sumber:</strong> BPS — pertumbuhan PDB 2019–2025. Kontraksi 2020 (-2,07%) adalah dampak pandemi COVID-19.</p>
+  </section>
+
+  <section class="card">
+    <h2>Perdagangan: ekspor, impor, dan surplus</h2>
+    <p>Ekspor 2025 mencapai rekor US$ 282,9 miliar (+6,15%), impor US$ 241,9 miliar (+2,83%), sehingga surplus US$ 41,05 miliar.</p>
+    <div class="chart" id="chart-trade"></div>
+    <p class="src"><strong>Sumber:</strong> BPS. <strong>Catatan:</strong> surplus perdagangan tercatat 68 bulan berturut-turut sejak Mei 2020 (per Desember 2025). Mitra surplus terbesar 2025: Amerika Serikat (US$ 18,11 miliar), India (US$ 13,49 miliar), dan Filipina (US$ 8,42 miliar).</p>
+  </section>
+
+  <section class="card">
+    <h2>Lima sektor terbesar</h2>
+    <p>Lima sektor ini bersama-sama menyumbang <strong>63,92% dari PDB</strong> pada 2025 (BPS):</p>
+    <ol class="tight">
+      <li>Industri pengolahan</li>
+      <li>Perdagangan besar dan eceran</li>
+      <li>Pertanian, kehutanan, dan perikanan</li>
+      <li>Konstruksi</li>
+      <li>Pertambangan dan penggalian</li>
+    </ol>
+    <p class="src"><strong>Sumber:</strong> BPS, 2025.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <hr>
+  <p>STATISTIKA — situs statistik nasional statis. Semua angka berasal dari publikasi resmi (BPS, World Bank, Kemendagri, Kemnaker) dengan sumber dan tahun di setiap angka.</p>
+</footer>
+</body>
+</html>

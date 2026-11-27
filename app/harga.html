@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harga &amp; Kerja — STATISTIKA Indonesia</title>
+<meta name="description" content="Inflasi, pengangguran, kemiskinan dan upah minimum provinsi Indonesia 2026.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="tables.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body data-page="harga">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-name">STATISTIKA</span>
+      <span class="brand-tag">Indonesia</span>
+    </div>
+    <p class="brand-sub">Satu negara, dalam angka — resmi, terbaru, dan bisa dicek sumbernya.</p>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="ekonomi.html">Ekonomi</a>
+      <a href="penduduk.html">Penduduk</a>
+      <a href="daerah.html">Daerah</a>
+      <a href="harga.html" aria-current="page">Harga &amp; Kerja</a>
+      <a href="sumber.html">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Harga &amp; Tenaga Kerja</p>
+  <h1>Harga &amp; kerja: inflasi jinak, kerja membaik</h1>
+  <p class="lede">Inflasi rata-rata 1,9% pada 2025, pengangguran 4,85% pada Agustus 2025, dan kemiskinan 8,25% pada September 2025 — ketiganya membaik dari puncaknya.</p>
+
+  <div class="kpis">
+    <div class="kpi accent"><div class="k-label">Inflasi rata-rata</div><div class="k-value">1,9%</div><div class="k-note">2025 · akhir tahun 2,9%</div><div class="k-src">Sumber: World Bank WDI / BPS</div></div>
+    <div class="kpi"><div class="k-label">Pengangguran terbuka</div><div class="k-value">4,85%</div><div class="k-note">Agustus 2025 · 7,46 juta orang</div><div class="k-src">Sumber: BPS Sakernas</div></div>
+    <div class="kpi"><div class="k-label">Kemiskinan</div><div class="k-value">8,25%</div><div class="k-note">September 2025 · Maret 2026: 8,07%</div><div class="k-src">Sumber: BPS</div></div>
+  </div>
+
+  <section class="card">
+    <h2>Satu grafik, tiga cerita</h2>
+    <p>Inflasi melonjak ke 5,51% pada 2022 lalu jinak kembali; pengangguran dan kemiskinan turun pelan tapi konsisten sejak 2021.</p>
+    <div class="chart-toggle" role="group" aria-label="Pilih data grafik">
+      <button type="button" id="btn-inflation" aria-pressed="true">Inflasi (%)</button>
+      <button type="button" id="btn-unemployment" aria-pressed="false">Pengangguran (%)</button>
+      <button type="button" id="btn-poverty" aria-pressed="false">Kemiskinan (%)</button>
+    </div>
+    <div class="chart" id="chart-prices"></div>
+    <p class="src" id="prices-src"><strong>Sumber:</strong> BPS / World Bank WDI — inflasi CPI rata-rata tahunan 2021–2025.</p>
+  </section>
+
+  <section class="card">
+    <h2>Upah minimum provinsi (UMP) 2026</h2>
+    <p>Berlaku 1 Januari 2026 berdasarkan PP 49/2025 dan SK Gubernur masing-masing. Jakarta tertinggi, Jawa Barat terendah; upah kota/kabupaten (UMK) bisa lebih tinggi — UMK tertinggi adalah Kota Bekasi, Rp 5.999.443.</p>
+    <div class="table-scroll">
+      <table class="data" id="tbl-wage">
+        <thead><tr>
+          <th data-sort>Provinsi</th>
+          <th data-sort data-type="num" class="num">UMP 2026 (Rp/bulan)</th>
+          <th data-sort data-type="num" class="num">Naik dari 2025</th>
+        </tr></thead>
+        <tbody><!-- diisi main.js --></tbody>
+      </table>
+    </div>
+    <p class="src"><strong>Sumber:</strong> Kemnaker / SK Gubernur, PP 49/2025. Kenaikan dibulatkan ke 0,1%. Klik judul kolom untuk mengurutkan.</p>
+  </section>
+
+  <section class="card">
+    <h2>Pasar kerja dalam tiga angka</h2>
+    <ul class="tight">
+      <li><strong>Partisipasi angkatan kerja 68,0%</strong> pada 2025 (World Bank WDI).</li>
+      <li><strong>Pekerja informal 57,8%</strong> dari yang bekerja pada Agustus 2025 — 84,58 juta orang tanpa kontrak tertulis atau jaminan sosial (BPS Sakernas).</li>
+      <li><strong>Upah rata-rata buruh/karyawan Rp 3,33 juta per bulan</strong> pada Agustus 2025 (BPS Sakernas).</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site">
+  <hr>
+  <p>STATISTIKA — situs statistik nasional statis. Semua angka berasal dari publikasi resmi (BPS, World Bank, Kemendagri, Kemnaker) dengan sumber dan tahun di setiap angka.</p>
+</footer>
+</body>
+</html>

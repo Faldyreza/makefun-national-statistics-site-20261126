@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumber — STATISTIKA Indonesia</title>
+<meta name="description" content="Daftar lengkap sumber setiap angka di STATISTIKA: BPS, World Bank, Kemendagri, Kemnaker.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body data-page="sumber">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-name">STATISTIKA</span>
+      <span class="brand-tag">Indonesia</span>
+    </div>
+    <p class="brand-sub">Satu negara, dalam angka — resmi, terbaru, dan bisa dicek sumbernya.</p>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="ekonomi.html">Ekonomi</a>
+      <a href="penduduk.html">Penduduk</a>
+      <a href="daerah.html">Daerah</a>
+      <a href="harga.html">Harga &amp; Kerja</a>
+      <a href="sumber.html" aria-current="page">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Sumber</p>
+  <h1>Dari mana angka-angka ini berasal</h1>
+  <p class="lede">Setiap angka di situs ini memakai angka resmi yang diterbitkan lembaga statistik. Di bawah ini daftar lengkapnya — penerbit, angka yang diambil, dan catatan metodenya.</p>
+
+  <section class="card">
+    <h2>Daftar sumber</h2>
+    <ol class="sources" id="source-list"><!-- diisi main.js dari data.js --></ol>
+  </section>
+
+  <section class="card">
+    <h2>Kenapa dua angka bisa berbeda</h2>
+    <p>Contoh: penduduk 2025 tercatat <strong>284,4 juta</strong> (BPS, proyeksi tengah tahun) dan <strong>285,7 juta</strong> (World Bank WDI), sementara Kemendagri mencatat <strong>288,3 juta</strong> penduduk terdaftar per 31 Desember 2025. Ketiganya benar menurut metodenya masing-masing — proyeksi, estimasi model, dan pencatatan administrasi — karena itu situs ini selalu menulis sumber dan tahun di samping angkanya, bukan satu angka tanpa konteks.</p>
+    <p class="src"><strong>Prinsip situs ini:</strong> angka yang tidak terverifikasi dari publikasi resmi tidak ditampilkan.</p>
+  </section>
+
+  <section class="card tinted">
+    <h2>Tentang STATISTIKA</h2>
+    <p>Situs statis berbahasa Indonesia tentang satu negara, Indonesia. Dibangun dengan HTML, CSS, dan JavaScript biasa — tanpa framework, tanpa jaringan. Semua data tersimpan di berkas <code>data.js</code>; semua grafik digambar sebagai SVG dari data itu oleh <code>charts.js</code>; tabel diurutkan dan disaring oleh <code>tables.js</code>.</p>
+    <p>Entri untuk bounty make.fun <strong>best-national-statistics-site-20261126-0539</strong> — situs statistik nasional terbaik.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <hr>
+  <p>STATISTIKA — situs statistik nasional statis. Semua angka berasal dari publikasi resmi (BPS, World Bank, Kemendagri, Kemnaker) dengan sumber dan tahun di setiap angka.</p>
+</footer>
+</body>
+</html>

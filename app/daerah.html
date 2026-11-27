@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daerah — STATISTIKA Indonesia</title>
+<meta name="description" content="Tabel provinsi Indonesia: penduduk, kepadatan, luas dan ibu kota. Bisa diurutkan dan dicari.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="tables.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body data-page="daerah">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-name">STATISTIKA</span>
+      <span class="brand-tag">Indonesia</span>
+    </div>
+    <p class="brand-sub">Satu negara, dalam angka — resmi, terbaru, dan bisa dicek sumbernya.</p>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="ekonomi.html">Ekonomi</a>
+      <a href="penduduk.html">Penduduk</a>
+      <a href="daerah.html" aria-current="page">Daerah</a>
+      <a href="harga.html">Harga &amp; Kerja</a>
+      <a href="sumber.html">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Daerah</p>
+  <h1>Daerah: 38 provinsi, satu Jawa yang padat</h1>
+  <p class="lede">Tiga provinsi terpadat — Jawa Barat, Jawa Timur, Jawa Tengah — semuanya di Jawa dan bersama-sama menampung 131 juta jiwa, hampir separuh penduduk Indonesia.</p>
+
+  <section class="card">
+    <h2>12 provinsi terbesar menurut penduduk</h2>
+    <div class="table-tools">
+      <label for="q-province">Cari provinsi atau ibu kota:</label>
+      <input type="search" id="q-province" placeholder="mis. Jawa, Medan, Papua…" autocomplete="off">
+      <span class="rowcount" id="count-province"></span>
+    </div>
+    <div class="table-scroll">
+      <table class="data" id="tbl-province">
+        <thead><tr>
+          <th data-sort>Provinsi</th>
+          <th data-sort>Ibu kota</th>
+          <th data-sort>Pulau</th>
+          <th data-sort data-type="num" class="num">Penduduk 2025</th>
+          <th data-sort data-type="num" class="num">Kepadatan /km²</th>
+          <th data-sort data-type="num" class="num">Luas (km²)</th>
+        </tr></thead>
+        <tbody><!-- diisi main.js --></tbody>
+      </table>
+    </div>
+    <p class="src"><strong>Sumber:</strong> BPS, proyeksi tengah 2025. Klik judul kolom untuk mengurutkan; ketik di kotak pencari untuk menyaring. 12 provinsi terbesar dari 38 provinsi. Provinsi terkecil: Papua Selatan, 549.651 jiwa.</p>
+  </section>
+
+  <section class="card">
+    <h2>Kontras yang tajam</h2>
+    <ul class="tight">
+      <li><strong>Terpadat:</strong> DKI Jakarta — 10,68 juta jiwa di 662 km², kepadatan 16.155 jiwa/km².</li>
+      <li><strong>Terbesar:</strong> Jawa Barat — 50,76 juta jiwa, lebih besar dari penduduk Spanyol.</li>
+      <li><strong>Terluas di tabel ini:</strong> Riau — 89.901 km² dengan kepadatan hanya 76 jiwa/km².</li>
+      <li><strong>Terkecil:</strong> Papua Selatan — 549.651 jiwa (2025, BPS), kurang dari 1,1% penduduk Jawa Barat.</li>
+    </ul>
+    <p class="src"><strong>Sumber:</strong> BPS, proyeksi tengah 2025.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <hr>
+  <p>STATISTIKA — situs statistik nasional statis. Semua angka berasal dari publikasi resmi (BPS, World Bank, Kemendagri, Kemnaker) dengan sumber dan tahun di setiap angka.</p>
+</footer>
+</body>
+</html>
