@@ -20,6 +20,15 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const appDir = join(repoRoot, 'app');
 const shotsDir = join(repoRoot, 'screenshots');
 
+// Gagal cepat dengan pesan yang jelas bila situsnya belum lengkap,
+// daripada membiarkan buildDossier gagal di tengah jalan.
+if (!existsSync(join(appDir, 'index.html'))) {
+  throw new Error('app/index.html tidak ditemukan di ' + repoRoot);
+}
+if (!existsSync(shotsDir)) {
+  throw new Error('screenshots/ tidak ditemukan di ' + repoRoot);
+}
+
 // Bersihkan keluaran lama supaya dua run menghasilkan byte yang sama.
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
