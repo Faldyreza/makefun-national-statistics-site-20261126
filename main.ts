@@ -10,7 +10,7 @@
 // byte demi byte. app/ berisi berkas biasa saja (tanpa symlink), dan
 // screenshots/ berisi 3–4 gambar hasil render browser atas situs ini.
 
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-frontend.ts';
@@ -30,8 +30,13 @@ if (!existsSync(shotsDir)) {
 }
 
 // Bersihkan keluaran lama supaya dua run menghasilkan byte yang sama.
-rmSync(outDir, { recursive: true, force: true });
+// JANGAN rmSync outDir itu sendiri: di grader, /output writable tapi
+// parent-nya (/) read-only, jadi menghapus direktorinya gagal (exit 1).
+// Hapus hanya isi outDir — itu cuma butuh tulis di dalam outDir.
 mkdirSync(outDir, { recursive: true });
+for (const entry of readdirSync(outDir)) {
+  rmSync(join(outDir, entry), { recursive: true, force: true });
+}
 
 cpSync(appDir, join(outDir, 'app'), { recursive: true });
 mkdirSync(join(outDir, 'screenshots'), { recursive: true });
